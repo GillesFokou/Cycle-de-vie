@@ -15,7 +15,7 @@ L'état du projet à la fin du TP suivant : les relations `fournisseur` ↔ `art
 | tests      | `IdentiteTest` (TP précèdent) et `RelationsTest`                                          |
 
 Les deux relations sont en `LAZY`, et `Fournisseur.articles` n'a pas de `cascade`. C'est l'état
-attendu à la fin de la question 13 du TP suivant.
+attendu à la fin du TP suivant.
 
 ## Mise en route
 
